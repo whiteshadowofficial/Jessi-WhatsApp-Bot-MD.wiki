@@ -6,33 +6,26 @@
 
 🎭 දැන් bot fork කරන්න.
 
+[Fork now](https://github.com/whiteshadowofficial/Jessi-WhatsApp-Bot-MD/fork)
 
+🎭 Heroku account එකක් හදාගන්න.
+
+[Watch video and create heroku account](https://youtu.be/-l7z5KFLzro)
 https://youtu.be/hWbt_xXs6m0
 
-කොහොමද heroku account එකක් හදාගන්නේ...👇
+Bot heroku වෙත deploy කරන්න.
 
-https://youtu.be/-l7z5KFLzro
+[Video link](https://youtu.be/_X9sl_0-LfU)
 
-කොහොමද බොට්ව heroku වෙත deploy කරන්නේ...👇
-
-https://youtu.be/hWbt_xXs6m0
-
-Video එක අනික් අයටත් බලන්න share කරන්න.
 
 මොකක් හරි ප්‍රශ්නයක් තියේ නම් පහල link එකෙන් group එකට ඇවිල්ලා message එකක් දාන්න.
 
 
-මගේ ගෘප්වලට සෙට් වෙන්න
-
-🍁𝗪ʜᴀᴛꜱ𝗔ᴘᴘ 𝗚ʀᴏᴜᴘ
-👇👇👇👇👇👇👇
-
 Bot support group...🎓
 
-https://chat.whatsapp.com/KlpSnFrspoaEu2kRrjx8v4
+[Join group ](https://chat.whatsapp.com/KlpSnFrspoaEu2kRrjx8v4)
 
 WS MODZ Group...🎓
 
-https://chat.whatsapp.com/I1uZccqxoqx5sOPrYHsbyc
+[Join ws mod group ](https://chat.whatsapp.com/I1uZccqxoqx5sOPrYHsbyc)
 
-මතක් කරලා විඩියෝ එකට Like කරලා comment කරන්න 🤫 subscribe කරලා බෙල් එක ඔන් කරගන්න.
