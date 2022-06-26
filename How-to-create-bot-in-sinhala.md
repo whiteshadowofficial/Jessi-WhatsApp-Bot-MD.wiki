@@ -2,7 +2,7 @@ Jessi-WhatsApp-Bot-MD Public release 🎓
 
 ![](https://telegra.ph/file/88a56254652db7257cbf7.jpg)
 
-🎭 මුලින්ම Github account එකක් හදාගන්න.
+🎭 මුලින්ම පහල video එක බලලා Github account එකක් හදාගන්න...👇
 
 ![](https://telegra.ph/file/4df0a3cc7a249493af61e.jpg)
 
