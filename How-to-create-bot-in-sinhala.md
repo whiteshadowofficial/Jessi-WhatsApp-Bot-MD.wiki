@@ -11,7 +11,7 @@
 🎭 Heroku account එකක් හදාගන්න.
 
 [Watch video and create heroku account](https://youtu.be/-l7z5KFLzro)
-https://youtu.be/hWbt_xXs6m0
+
 
 Bot heroku වෙත deploy කරන්න.
 
