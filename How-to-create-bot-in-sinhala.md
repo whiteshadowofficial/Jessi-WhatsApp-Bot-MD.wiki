@@ -20,7 +20,6 @@ Jessi-WhatsApp-Bot-MD Public release 🎓
 
 🎭 Heroku account එකක් හදාගන්න.
 
-![](https://telegra.ph/file/2d55221724aff81fc3702.jpg)
 
 [Watch video and create heroku account](https://youtu.be/-l7z5KFLzro)
 
