@@ -14,7 +14,9 @@ Jessi-WhatsApp-Bot-MD Public release 🎓
 
 [Fork now](https://github.com/whiteshadowofficial/Jessi-WhatsApp-Bot-MD/fork)
 
-🎭Qr code එක scan කරන්න.
+🎭 පහත video එක බලලා Qr code එක scan කරන්න.
+
+![](https://telegra.ph/file/59342f9221dcc2ad8e06b.jpg)
 
 [Video link](https://youtu.be/hWbt_xXs6m0)
 
