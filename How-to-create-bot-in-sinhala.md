@@ -8,6 +8,10 @@
 
 [Fork now](https://github.com/whiteshadowofficial/Jessi-WhatsApp-Bot-MD/fork)
 
+🎭Qr code එක scan කරන්න.
+
+[Video link](https://youtu.be/hWbt_xXs6m0)
+
 🎭 Heroku account එකක් හදාගන්න.
 
 [Watch video and create heroku account](https://youtu.be/-l7z5KFLzro)
